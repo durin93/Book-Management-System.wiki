@@ -15,7 +15,13 @@ Date: Wed, 19 Sep 2018 11:58:59 GMT
   "userId": 1,
   "bookId": 1,
   "historyType": "등록",
-  "createDate": "2018.09.19"
+  "createDate": "2018.09.19",
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://localhost:8080/api/histories/1"
+    }
+   ]
 }
 ~~~
 
@@ -35,69 +41,32 @@ Transfer-Encoding: chunked
 Date: Wed, 19 Sep 2018 12:00:07 GMT
 
 {
-  "histories": [
+    "histories": [
     {
       "userId": 1,
       "bookId": 1,
       "historyType": "등록",
-      "createDate": "2018.09.19"
+      "createDate": "2018.09.19",
+      "links": [
+        {
+          "rel": "self",
+          "href": "http://localhost:8080/api/histories/1"
+        }
+      ]
     },
     {
       "userId": 1,
       "bookId": 1,
       "historyType": "수정",
-      "createDate": "2018.09.19"
-    },
-    {
-      "userId": 1,
-      "bookId": 1,
-      "historyType": "수정",
-      "createDate": "2018.09.19"
-    },
-    {
-      "userId": 1,
-      "bookId": 1,
-      "historyType": "삭제",
-      "createDate": "2018.09.19"
-    },
-    {
-      "userId": 1,
-      "bookId": 2,
-      "historyType": "등록",
-      "createDate": "2018.09.19"
-    },
-    {
-      "userId": 1,
-      "bookId": 2,
-      "historyType": "대여",
-      "createDate": "2018.09.19"
-    },
-    {
-      "userId": 1,
-      "bookId": 2,
-      "historyType": "반납",
-      "createDate": "2018.09.19"
-    },
-    {
-      "userId": 1,
-      "bookId": 2,
-      "historyType": "대여",
-      "createDate": "2018.09.19"
-    },
-    {
-      "userId": 1,
-      "bookId": 3,
-      "historyType": "등록",
-      "createDate": "2018.09.19"
-    },
-    {
-      "userId": 1,
-      "bookId": 3,
-      "historyType": "대여",
-      "createDate": "2018.09.19"
+      "createDate": "2018.09.19",
+      "links": [
+        {
+          "rel": "self",
+          "href": "http://localhost:8080/api/histories/2"
+        }
+      ]
     }
-  ],
-  "size": 10
+  ]
 }
 ~~~
 
