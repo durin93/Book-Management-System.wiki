@@ -1,4 +1,4 @@
-Welcome to the Book-Management-System wiki!
+Book Management System API Docs
 
 [Users API](https://github.com/durin93/Book-Management-System/wiki/USERS-API)
 
