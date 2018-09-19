@@ -4,8 +4,8 @@
 |----- | ----------- | 
 | POST |  /api/books| 
 
-| BODY |  {"title": "스페인 너는 자유다", "author" : "손미나", "pageNumber" : 10, "releaseDate" : "2006-07-28", "weight" : 15} |
-|---|---|
+|BODY|  {"title": "스페인 너는 자유다", "author" : "손미나", "pageNumber" : 10, "releaseDate" : "2006-07-28", "weight" : 15} |
+|--|---|
 
 ### response
 ~~~
