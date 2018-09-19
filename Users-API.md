@@ -4,6 +4,8 @@
 |----- | ----------- | ------- | 
 | POST |  /api/users | 회원 등록 |
 
+|BODY|  {"userId": "durinId", "password" : "1234", "name":"lee"} |
+|--|---|
 ### response
 ~~~
 HTTP/1.1 201 
@@ -30,6 +32,8 @@ Response code: 201;
 메소드 | 경로 | 설명 | 
 |----- | ----------- | ------- | 
 | POST |  /api/users/authentication | 로그인 |
+
+|BODY|  {"userId": "durin93", "password" : "1234"} |
 ### response
 ~~~
 HTTP/1.1 200 
@@ -49,6 +53,6 @@ Date: Wed, 19 Sep 2018 11:23:12 GMT
     }
   ]
 }
-Response code: 200; 
 ~~~
 
+---
