@@ -6,6 +6,7 @@
 
 |BODY|  {"userId": "durinId", "password" : "1234", "name":"lee"} |
 |--|---|
+
 ### response
 ~~~
 HTTP/1.1 201 
@@ -34,6 +35,8 @@ Response code: 201;
 | POST |  /api/users/authentication | 로그인 |
 
 |BODY|  {"userId": "durin93", "password" : "1234"} |
+|--|---|
+
 ### response
 ~~~
 HTTP/1.1 200 
