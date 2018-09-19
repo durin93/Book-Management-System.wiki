@@ -16,7 +16,6 @@ Date: Wed, 19 Sep 2018 11:24:04 GMT
 
 {
     "userId": "durinId",
-    "password": "1234",
     "name": "lee",
     "links": [
         {
@@ -47,7 +46,6 @@ Date: Wed, 19 Sep 2018 11:23:12 GMT
 
 {
   "userId": "durin93",
-  "password": "1234",
   "name": "이승철",
   "links": [
     {
