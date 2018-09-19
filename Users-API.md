@@ -1,8 +1,8 @@
 ## Users API
 ### 회원 등록
-메소드 | 경로 | 설명 | 
-|----- | ----------- | ------- | 
-| POST |  /api/users | 회원 등록 |
+메소드 | 경로 |
+|----- | ----------- | 
+| POST |  /api/users | 
 
 |BODY|  {"userId": "durinId", "password" : "1234", "name":"lee"} |
 |--|---|
@@ -24,14 +24,12 @@ Date: Wed, 19 Sep 2018 11:24:04 GMT
         }
     ]
 }
-
-Response code: 201;
 ~~~
 
 ### 회원 로그인
-메소드 | 경로 | 설명 | 
-|----- | ----------- | ------- | 
-| POST |  /api/users/authentication | 로그인 |
+메소드 | 경로 |
+|----- | ----------- | 
+| POST |  /api/users/authentication | 
 
 |BODY|  {"userId": "durin93", "password" : "1234"} |
 |--|---|
@@ -56,4 +54,28 @@ Date: Wed, 19 Sep 2018 11:23:12 GMT
 }
 ~~~
 
+
+### 회원 조회
+메소드 | 경로 |
+|----- | ----------- | 
+| GET |  /api/users/{id}|
+
+### response
+~~~
+HTTP/1.1 200 
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Wed, 19 Sep 2018 16:11:52 GMT
+
+{
+  "userId": "durin93",
+  "name": "이승철",
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://localhost:8080/api/users/1"
+    }
+  ]
+}
+~~~
 ---
